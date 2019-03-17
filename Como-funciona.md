@@ -1,4 +1,3 @@
-## Como usar?
 Quando você acionar o bot do telegram você irá despejar o alimento, no caso a ração, do seu animalzinho no seu pote de comida. Isso mesmo! Você previamente vai suprir o dispenser e só. Depois disso você despeja a comida do seu pet via internet.
 
 ## Como monitorar?
